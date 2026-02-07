@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adaptive Momentum Engine</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- HEADER -->
+
+<div class="header">
+
+<h1>Momentum Dashboard</h1>
+
+<p id="aiMessage">
+Complete today's goal to maintain your momentum.
+</p>
+
+</div>
+
+<!-- MOMENTUM SCORE -->
+
+<div class="card">
+
+<h2>Momentum Score</h2>
+
+<h1 id="momentumScore">50</h1>
+
+<div class="progress-bar">
+<div id="momentumBar" class="progress-fill"></div>
+</div>
+
+<p id="streak">Streak: 0 days</p>
+
+</div>
+
+<!-- DAILY MICRO GOAL -->
+
+<div class="card">
+
+<h3>Today's Micro-Goal</h3>
+
+<p id="dailyGoal">
+Complete band assessment to update momentum
+</p>
+
+<button onclick="completeGoal()">
+Complete Goal
+</button>
+
+</div>
+
+<!-- BAND INPUT -->
+
+<div class="card">
+
+<h3>Band Assessment</h3>
+
+<input id="listening" placeholder="Listening band" type="number" step="0.5">
+
+<input id="reading" placeholder="Reading band" type="number" step="0.5">
+
+<input id="writing" placeholder="Writing band" type="number" step="0.5">
+
+<input id="speaking" placeholder="Speaking band" type="number" step="0.5">
+
+<input id="target" placeholder="Target band" type="number" step="0.5" value="7">
+
+<button onclick="calculateBand()">
+Update Progress
+</button>
+
+</div>
+
+<!-- BAND RESULT -->
+
+<div class="card">
+
+<h3 id="bandResult">
+Overall Band: -
+</h3>
+
+<h3 id="readiness">
+Readiness: -
+</h3>
+
+</div>
+
+<!-- WEAK AREAS -->
+
+<div class="card">
+
+<h3>Weak Areas</h3>
+
+<div id="weakAreas"></div>
+
+</div>
+
+<!-- MOMENTUM PROTECTION -->
+
+<div class="card">
+
+<button onclick="protectMomentum()">
+Resume After Break
+</button>
+
+<p id="protectionMsg"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
